@@ -1,0 +1,380 @@
+{
+  "user_id": "U5",
+  "n_days": 30,
+  "trends": {
+    "steps": {
+      "trend_label": "stable",
+      "routine_label": "weak routine",
+      "slope_per_day": -19.48743,
+      "r_value": -0.0698,
+      "p_value": 0.71403,
+      "mean": 7791.67,
+      "std": 2458.25,
+      "cv": 0.3155,
+      "moving_avg_start": 8091.23,
+      "moving_avg_end": 7498.16,
+      "explanation": "The daily step count remained broadly stable over 30 days (slope = -19.4874 units/day, r = -0.070), indicating no meaningful linear trend. The 7-day moving average moved from 8091.23 at the start to 7498.16 at the end of the period. With a coefficient of variation of 0.315, the data reflects a weak routine (mean = 7791.67, std = 2458.25)."
+    },
+    "sleep_hours": {
+      "trend_label": "stable",
+      "routine_label": "strong routine",
+      "slope_per_day": -0.004894,
+      "r_value": -0.0512,
+      "p_value": 0.788252,
+      "mean": 7.19,
+      "std": 0.84,
+      "cv": 0.1171,
+      "moving_avg_start": 7.5,
+      "moving_avg_end": 7.03,
+      "explanation": "The sleep duration remained broadly stable over 30 days (slope = -0.0049 units/day, r = -0.051), indicating no meaningful linear trend. The 7-day moving average moved from 7.50 at the start to 7.03 at the end of the period. With a coefficient of variation of 0.117, the data reflects a strong routine (mean = 7.19, std = 0.84)."
+    },
+    "screen_time_hours": {
+      "trend_label": "stable",
+      "routine_label": "weak routine",
+      "slope_per_day": 0.00941,
+      "r_value": 0.0442,
+      "p_value": 0.816623,
+      "mean": 5.73,
+      "std": 1.87,
+      "cv": 0.3271,
+      "moving_avg_start": 6.41,
+      "moving_avg_end": 5.93,
+      "explanation": "The screen time remained broadly stable over 30 days (slope = +0.0094 units/day, r = 0.044), indicating no meaningful linear trend. The 7-day moving average moved from 6.41 at the start to 5.93 at the end of the period. With a coefficient of variation of 0.327, the data reflects a weak routine (mean = 5.73, std = 1.87)."
+    },
+    "deep_work_hours": {
+      "trend_label": "increasing",
+      "routine_label": "weak routine",
+      "slope_per_day": 0.052681,
+      "r_value": 0.2783,
+      "p_value": 0.136402,
+      "mean": 3.55,
+      "std": 1.67,
+      "cv": 0.4698,
+      "moving_avg_start": 2.38,
+      "moving_avg_end": 3.84,
+      "explanation": "The deep work hours showed a increasing trend over 30 days (slope = +0.0527 units/day, r = 0.278, p = 0.1364), corresponding to approximately 44.6% change over the observed period. The 7-day moving average moved from 2.38 at the start to 3.84 at the end of the period. With a coefficient of variation of 0.470, the data reflects a weak routine (mean = 3.55, std = 1.67)."
+    },
+    "exercise_minutes": {
+      "trend_label": "stable",
+      "routine_label": "weak routine",
+      "slope_per_day": 0.560178,
+      "r_value": 0.214,
+      "p_value": 0.25614,
+      "mean": 52.13,
+      "std": 23.04,
+      "cv": 0.442,
+      "moving_avg_start": 46.96,
+      "moving_avg_end": 54.39,
+      "explanation": "The exercise duration remained broadly stable over 30 days (slope = +0.5602 units/day, r = 0.214), indicating no meaningful linear trend. The 7-day moving average moved from 46.96 at the start to 54.39 at the end of the period. With a coefficient of variation of 0.442, the data reflects a weak routine (mean = 52.13, std = 23.04)."
+    }
+  },
+  "correlations": [
+    {
+      "metric_a": "steps",
+      "metric_b": "deep_work_hours",
+      "pearson_r": -0.3519,
+      "p_value": 0.056498,
+      "n_observations": 30,
+      "strength": "moderate",
+      "direction": "negative",
+      "explanation": "Daily step count and deep work hours show a moderate negative correlation (r = -0.352, p = 0.0565, n = 30). Higher daily step count tends to coincide with lower deep work hours."
+    },
+    {
+      "metric_a": "sleep_hours",
+      "metric_b": "screen_time_hours",
+      "pearson_r": 0.3499,
+      "p_value": 0.058061,
+      "n_observations": 30,
+      "strength": "moderate",
+      "direction": "positive",
+      "explanation": "Sleep duration and screen time show a moderate positive correlation (r = 0.350, p = 0.0581, n = 30). Higher sleep duration tends to coincide with higher screen time."
+    }
+  ],
+  "week_over_week": {
+    "steps": {
+      "metric": "steps",
+      "first_half_mean": 8257.0,
+      "second_half_mean": 7326.33,
+      "absolute_change": -930.67,
+      "percent_change": -11.27,
+      "t_statistic": 1.0382,
+      "p_value": 0.309234,
+      "is_significant": false,
+      "direction": "unchanged",
+      "explanation": "Daily step count showed no significant change between the first half (mean = 8257.00) and the second half (mean = 7326.33) of the observation period (t = 1.038, p = 0.3092)."
+    },
+    "sleep_hours": {
+      "metric": "sleep_hours",
+      "first_half_mean": 7.22,
+      "second_half_mean": 7.15,
+      "absolute_change": -0.07,
+      "percent_change": -0.92,
+      "t_statistic": 0.2133,
+      "p_value": 0.832685,
+      "is_significant": false,
+      "direction": "unchanged",
+      "explanation": "Sleep duration showed no significant change between the first half (mean = 7.22) and the second half (mean = 7.15) of the observation period (t = 0.213, p = 0.8327)."
+    },
+    "screen_time_hours": {
+      "metric": "screen_time_hours",
+      "first_half_mean": 5.37,
+      "second_half_mean": 6.09,
+      "absolute_change": 0.73,
+      "percent_change": 13.54,
+      "t_statistic": -1.064,
+      "p_value": 0.296675,
+      "is_significant": false,
+      "direction": "unchanged",
+      "explanation": "Screen time showed no significant change between the first half (mean = 5.37) and the second half (mean = 6.09) of the observation period (t = -1.064, p = 0.2967)."
+    },
+    "deep_work_hours": {
+      "metric": "deep_work_hours",
+      "first_half_mean": 3.03,
+      "second_half_mean": 4.06,
+      "absolute_change": 1.03,
+      "percent_change": 33.85,
+      "t_statistic": -1.746,
+      "p_value": 0.092373,
+      "is_significant": false,
+      "direction": "unchanged",
+      "explanation": "Deep work hours showed no significant change between the first half (mean = 3.03) and the second half (mean = 4.06) of the observation period (t = -1.746, p = 0.0924)."
+    },
+    "exercise_minutes": {
+      "metric": "exercise_minutes",
+      "first_half_mean": 44.53,
+      "second_half_mean": 59.73,
+      "absolute_change": 15.2,
+      "percent_change": 34.13,
+      "t_statistic": -1.8842,
+      "p_value": 0.070399,
+      "is_significant": false,
+      "direction": "unchanged",
+      "explanation": "Exercise duration showed no significant change between the first half (mean = 44.53) and the second half (mean = 59.73) of the observation period (t = -1.884, p = 0.0704)."
+    }
+  },
+  "anomalies": [
+    {
+      "user_id": "U5",
+      "date": "2026-01-09",
+      "metric": "exercise_minutes",
+      "actual_value": 7.0,
+      "expected_value": 52.1333,
+      "z_score": null,
+      "anomaly_score": -0.0234,
+      "detection_method": "isolation_forest",
+      "severity": "medium",
+      "percentile_rank": 3.3,
+      "explanation": "Isolation Forest flagged 2026-01-09 as a multivariate anomaly (anomaly score = -0.0234). The largest single-metric deviation on this day was exercise_minutes = 7.00 (approx. 1.96σ from mean, 3th percentile). Note: Isolation Forest evaluates all metrics jointly, so no single metric may be extreme in isolation."
+    },
+    {
+      "user_id": "U5",
+      "date": "2026-01-11",
+      "metric": "screen_time_hours",
+      "actual_value": 8.6,
+      "expected_value": 5.73,
+      "z_score": null,
+      "anomaly_score": -0.0021,
+      "detection_method": "isolation_forest",
+      "severity": "medium",
+      "percentile_rank": 93.3,
+      "explanation": "Isolation Forest flagged 2026-01-11 as a multivariate anomaly (anomaly score = -0.0021). The largest single-metric deviation on this day was screen_time_hours = 8.60 (approx. 1.53σ from mean, 93th percentile). Note: Isolation Forest evaluates all metrics jointly, so no single metric may be extreme in isolation."
+    }
+  ],
+  "insights": [
+    {
+      "user_id": "U5",
+      "metric": "steps",
+      "insight_type": "trend",
+      "insight": "",
+      "confidence": 0.5956,
+      "evidence": "",
+      "category": "physical_activity",
+      "abstained": true,
+      "abstain_reason": "no meaningful trend detected (r=-0.070, p=0.714)",
+      "confidence_breakdown": {
+        "metric": "steps",
+        "final_confidence": 0.5956,
+        "sub_scores": {
+          "trend_strength": 0.0698,
+          "data_completeness": 1.0,
+          "consistency": 0.6845,
+          "sample_size": 1.0
+        },
+        "weights": {
+          "trend_strength": 0.35,
+          "data_completeness": 0.25,
+          "consistency": 0.25,
+          "sample_size": 0.15
+        },
+        "should_abstain": true,
+        "abstain_reason": "no meaningful trend detected (r=-0.070, p=0.714)"
+      }
+    },
+    {
+      "user_id": "U5",
+      "metric": "sleep_hours",
+      "insight_type": "trend",
+      "insight": "",
+      "confidence": 0.6386,
+      "evidence": "",
+      "category": "sleep",
+      "abstained": true,
+      "abstain_reason": "no meaningful trend detected (r=-0.051, p=0.788)",
+      "confidence_breakdown": {
+        "metric": "sleep_hours",
+        "final_confidence": 0.6386,
+        "sub_scores": {
+          "trend_strength": 0.0512,
+          "data_completeness": 1.0,
+          "consistency": 0.8829,
+          "sample_size": 1.0
+        },
+        "weights": {
+          "trend_strength": 0.35,
+          "data_completeness": 0.25,
+          "consistency": 0.25,
+          "sample_size": 0.15
+        },
+        "should_abstain": true,
+        "abstain_reason": "no meaningful trend detected (r=-0.051, p=0.788)"
+      }
+    },
+    {
+      "user_id": "U5",
+      "metric": "screen_time_hours",
+      "insight_type": "trend",
+      "insight": "",
+      "confidence": 0.5837,
+      "evidence": "",
+      "category": "screen_time",
+      "abstained": true,
+      "abstain_reason": "no meaningful trend detected (r=0.044, p=0.817)",
+      "confidence_breakdown": {
+        "metric": "screen_time_hours",
+        "final_confidence": 0.5837,
+        "sub_scores": {
+          "trend_strength": 0.0442,
+          "data_completeness": 1.0,
+          "consistency": 0.6729,
+          "sample_size": 1.0
+        },
+        "weights": {
+          "trend_strength": 0.35,
+          "data_completeness": 0.25,
+          "consistency": 0.25,
+          "sample_size": 0.15
+        },
+        "should_abstain": true,
+        "abstain_reason": "no meaningful trend detected (r=0.044, p=0.817)"
+      }
+    },
+    {
+      "user_id": "U5",
+      "metric": "deep_work_hours",
+      "insight_type": "trend",
+      "insight": "The deep work hours showed an upward trend over the 30-day observation window, noticeably improved by approximately 1.58 units in total (44.6% relative to the mean of 3.55). The 7-day moving average shifted from 2.38 to 3.84. The user's deep work hours routine is characterised as a weak routine.",
+      "confidence": 0.63,
+      "evidence": "slope=+0.0527 units/day; r=0.278; p=0.1364; n=30; mean=3.55; std=1.67; CV=0.470; MA_start=2.38; MA_end=3.84; method=linear_regression + rolling_mean",
+      "category": "productivity",
+      "abstained": false,
+      "abstain_reason": "",
+      "confidence_breakdown": {
+        "metric": "deep_work_hours",
+        "final_confidence": 0.63,
+        "sub_scores": {
+          "trend_strength": 0.2783,
+          "data_completeness": 1.0,
+          "consistency": 0.5302,
+          "sample_size": 1.0
+        },
+        "weights": {
+          "trend_strength": 0.35,
+          "data_completeness": 0.25,
+          "consistency": 0.25,
+          "sample_size": 0.15
+        },
+        "should_abstain": false,
+        "abstain_reason": ""
+      }
+    },
+    {
+      "user_id": "U5",
+      "metric": "exercise_minutes",
+      "insight_type": "trend",
+      "insight": "The exercise duration remained broadly stable over the 30-day period, with no statistically meaningful linear trend detected (r = 0.214, p = 0.2561).",
+      "confidence": 0.6144,
+      "evidence": "slope=+0.5602 units/day; r=0.214; p=0.2561; n=30; mean=52.13; std=23.04; CV=0.442; MA_start=46.96; MA_end=54.39; method=linear_regression + rolling_mean",
+      "category": "physical_activity",
+      "abstained": false,
+      "abstain_reason": "",
+      "confidence_breakdown": {
+        "metric": "exercise_minutes",
+        "final_confidence": 0.6144,
+        "sub_scores": {
+          "trend_strength": 0.214,
+          "data_completeness": 1.0,
+          "consistency": 0.558,
+          "sample_size": 1.0
+        },
+        "weights": {
+          "trend_strength": 0.35,
+          "data_completeness": 0.25,
+          "consistency": 0.25,
+          "sample_size": 0.15
+        },
+        "should_abstain": false,
+        "abstain_reason": ""
+      }
+    },
+    {
+      "user_id": "U5",
+      "metric": "exercise_minutes",
+      "insight_type": "anomaly",
+      "insight": "On 2026-01-09, exercise duration was unusually low at 7.00 (expected ~52.13).",
+      "confidence": 0.5117,
+      "evidence": "actual=7.00; expected=52.13; percentile=3.3; anomaly_score=-0.0234; method=isolation_forest; severity=medium",
+      "category": "physical_activity",
+      "abstained": false,
+      "abstain_reason": ""
+    },
+    {
+      "user_id": "U5",
+      "metric": "screen_time_hours",
+      "insight_type": "anomaly",
+      "insight": "On 2026-01-11, screen time was unusually high at 8.60 (expected ~5.73).",
+      "confidence": 0.501,
+      "evidence": "actual=8.60; expected=5.73; percentile=93.3; anomaly_score=-0.0021; method=isolation_forest; severity=medium",
+      "category": "screen_time",
+      "abstained": false,
+      "abstain_reason": ""
+    },
+    {
+      "user_id": "U5",
+      "metric": "steps↔deep_work_hours",
+      "insight_type": "correlation",
+      "insight": "Daily step count is moderately negatively correlated with deep work hours (r = -0.352).",
+      "confidence": 0.2815,
+      "evidence": "pearson_r=-0.3519; p=0.056498; n=30; strength=moderate; direction=negative",
+      "category": "cross_metric",
+      "abstained": false,
+      "abstain_reason": ""
+    },
+    {
+      "user_id": "U5",
+      "metric": "sleep_hours↔screen_time_hours",
+      "insight_type": "correlation",
+      "insight": "Sleep duration is moderately positively correlated with screen time (r = 0.350).",
+      "confidence": 0.2799,
+      "evidence": "pearson_r=0.3499; p=0.058061; n=30; strength=moderate; direction=positive",
+      "category": "cross_metric",
+      "abstained": false,
+      "abstain_reason": ""
+    }
+  ],
+  "summary": {
+    "total_insights": 6,
+    "abstained_insights": 3,
+    "total_anomalies": 2,
+    "high_severity_anomalies": 0
+  }
+}
