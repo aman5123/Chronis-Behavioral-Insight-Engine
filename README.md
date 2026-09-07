@@ -35,8 +35,6 @@ flag anomalies, uncover cross-metric relationships, and identify week-over-week 
 Every finding is translated into a human-readable insight with a multi-factor confidence
 score. When evidence is too weak, the system **abstains** rather than risk a false claim.
 
-
-
 ---
 
 ## Architecture
